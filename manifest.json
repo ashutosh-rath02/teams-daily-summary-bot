@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "id": "your-bot-id-here",
+  "version": "1.0.0",
+  "packageName": "com.yourcompany.dailysummary",
+  "developer": {
+    "name": "Your Company",
+    "websiteUrl": "https://yourwebsite.com",
+    "privacyUrl": "https://yourwebsite.com/privacy",
+    "termsOfUseUrl": "https://yourwebsite.com/terms"
+  },
+  "name": {
+    "short": "Daily Summary Bot",
+    "full": "Daily Summary AI Agent"
+  },
+  "description": {
+    "short": "AI-powered daily activity summary bot",
+    "full": "Automatically monitors your Teams activities and provides intelligent daily summaries and answers questions about your workday."
+  },
+  "icons": {
+    "outline": "icon-outline.png",
+    "color": "icon-color.png"
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "your-bot-id-here",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "commandLists": [
+        {
+          "scopes": [
+            "personal",
+            "team",
+            "groupchat"
+          ],
+          "commands": [
+            {
+              "title": "summary",
+              "description": "Get today's summary"
+            },
+            {
+              "title": "tasks",
+              "description": "View your tasks"
+            },
+            {
+              "title": "help",
+              "description": "Show help message"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "your-bot-endpoint.azurewebsites.net"
+  ]
+}
+

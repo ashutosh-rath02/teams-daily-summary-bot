@@ -1,0 +1,51 @@
+{
+  "name": "teams-daily-summary-bot",
+  "version": "1.0.0",
+  "description": "AI-powered Microsoft Teams bot for daily activity summaries",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "test": "jest"
+  },
+  "keywords": [
+    "microsoft-teams",
+    "bot",
+    "ai",
+    "summary",
+    "graph-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@microsoft/teamsfx": "^2.0.0",
+    "botbuilder": "^4.20.0",
+    "botframework-connector": "^4.20.0",
+    "botframework-schema": "^4.20.0",
+    "@azure/msal-node": "^2.16.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "@azure/identity": "^4.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "node-cron": "^3.0.3",
+    "pg": "^8.11.3",
+    "winston": "^3.14.0",
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/express": "^4.17.21",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.12"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
